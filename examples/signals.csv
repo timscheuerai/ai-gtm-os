@@ -1,0 +1,9 @@
+domain,company,signal,date,source
+alderpay.example,Alderpay,problem_job_post,2026-12-01,Job board
+alderpay.example,Alderpay,new_leader,2026-11-20,LinkedIn
+brightdesk.example,Brightdesk,team_hiring,2026-11-28,Job board
+brightdesk.example,Brightdesk,follows_competitor,2026-10-25,LinkedIn
+cobaltly.example,Cobaltly,hiring_leader,2026-10-20,Job board
+dunewell.example,Dunewell,post_engager,2026-12-07,LinkedIn post
+everforma.example,Everforma,champion_joined,2026-12-02,CRM
+fernlane.example,Fernlane,team_hiring,2026-12-03,Job board

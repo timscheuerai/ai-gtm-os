@@ -1,0 +1,13 @@
+signal,kind,points,where_to_read_it
+signup,intent,,Your app or website form
+resource_request,intent,,Comments with your keyword
+post_engager,intent,,"Your team's posts, every day"
+new_follower,intent,,"Your LinkedIn accounts, every day"
+profile_viewer,intent,,"Your LinkedIn accounts, every week"
+website_visitor,intent,,A visitor tracker on your site
+champion_joined,market,50,A past champion starts at the account
+problem_job_post,market,30,A job post about the problem you solve
+hiring_leader,market,25,They are hiring a leader for the team you sell to
+new_leader,market,20,"A new leader in that team, under 1 year in"
+team_hiring,market,20,Hiring in the team you sell to
+follows_competitor,market,10,Followers of a competitor's page

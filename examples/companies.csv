@@ -1,0 +1,7 @@
+domain,company,industry,size,country,fit_score,source
+alderpay.example,Alderpay,Fintech SaaS,60,Switzerland,88,Sales Navigator
+brightdesk.example,Brightdesk,Support SaaS,35,Germany,82,Apollo
+cobaltly.example,Cobaltly,Data SaaS,140,Netherlands,76,Ocean
+dunewell.example,Dunewell,HR SaaS,25,United Kingdom,91,Lookalike of a won deal
+everforma.example,Everforma,Design agency,12,France,35,Directory
+fernlane.example,Fernlane,Logistics SaaS,80,United States,,Directory

@@ -1,0 +1,8 @@
+name,title,company,domain,linkedin_url,email,fit_score
+Ana Keller,Head of Sales,Alderpay,alderpay.example,https://www.linkedin.com/in/example-ana-keller/,ana@alderpay.example,90
+Ana Keller,Head of Sales,Alderpay,alderpay.example,linkedin.com/in/example-ana-keller,ana.keller@alderpay.example,90
+Ben Vogt,Founder,Brightdesk,brightdesk.example,https://www.linkedin.com/in/example-ben-vogt,ben@brightdesk.example,85
+Chloe Maas,VP Sales,Cobaltly,cobaltly.example,https://www.linkedin.com/in/example-chloe-maas,chloe@cobaltly.example,80
+Dan Reed,Founder,Dunewell,dunewell.example,https://www.linkedin.com/in/example-dan-reed,dan@dunewell.example,95
+Eva Lind,RevOps lead,Gatelytics,gatelytics.example,https://www.linkedin.com/in/example-eva-lind,eva@gatelytics.example,78
+Finn Osei,Head of Growth,Harborly,harborly.example,https://www.linkedin.com/in/example-finn-osei,finn@harborly.example,81
