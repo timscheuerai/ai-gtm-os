@@ -27,6 +27,7 @@ Add a rule only when something went wrong twice. Ask the owner before you do.
 | What do they say back? | `brain/objections.md` |
 | What worked? | `brain/results.md`, `brain/plays/` |
 | How does the founder think and write? | `founder/` |
+| How do the content skills work? | `founder/AGENTS.md` |
 | What happened, word for word? | `raw/` |
 | How is each system built? | `systems/` |
 | Which skill does the job? | `skills/README.md` |

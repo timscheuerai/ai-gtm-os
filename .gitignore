@@ -6,3 +6,9 @@ __pycache__/
 output/
 # real exports stay on your machine
 data/
+# local settings and working files of the skill library
+.oxygen/
+research/
+**/workspace.local.json
+**/notion.local.json
+founder/notion.json

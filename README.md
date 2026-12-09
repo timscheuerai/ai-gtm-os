@@ -59,20 +59,20 @@ The companies and people in `examples/` are made up. The rates in the math are c
 ```text
 CLAUDE.md     10 rules every agent follows
 brain/        ICP, positioning, offers, objections, results, plays
-founder/      7 files about the person who posts
+founder/      the person who posts, and the rules for content
 raw/          your calls, campaigns and sources, never edited
 systems/      how to build each of the 7, step by step
-skills/       12 skills, from lead sourcer to proposal writer
+skills/       91 skills: 12 core, and a library of 79
 tables/       empty tables for your CRM or spreadsheet
-tools/        outbound math, signal ranking, list cleaning
+tools/        outbound math, signal ranking, list cleaning, skill check
 map/          the whole system in Excalidraw
 ```
 
-[All 12 skills](skills/README.md) stop for your approval before anything is sent, posted or paid for.
+[All 91 skills](skills/README.md) stop for your approval before anything is sent, posted or paid for. Start with the 12 core skills; the library adds depth for content, video and OXYGEN.
 
 ## What you still need
 
-This repo is the brain and the playbook. To find emails, send and sync, you connect your own tools. I run it on [OXYGEN](https://oxygen-agent.com/?utm_source=github&utm_campaign=ai-gtm-os), the GTM platform I'm building, but every step works with other tools too.
+This repo is the brain and the playbook. To find emails, send and sync, you connect your own tools. I run it on [OXYGEN](https://oxygen-agent.com/?utm_source=github&utm_campaign=ai-gtm-os), the GTM platform I'm building, but every step works with other tools too. The 28 skills in the [OXYGEN group](skills/README.md#oxygen) need an OXYGEN account.
 
 ## Want it installed with you?
 
